@@ -19,4 +19,3 @@ Açılan sayfadaki "Assets" bölümünden kendi dosyanı seç.
 - Hızlı kar: Cmd+Shift+D (Windows: Ctrl+Shift+D)
 - Kar küreyici: Cmd+Shift+K (Windows: Ctrl+Shift+K)
 
-_Not: Yılbaşı ağacı ve teleferik şimdilik sadece Mac sürümünde._
